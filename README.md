@@ -8,7 +8,7 @@
 
 | | Modpack | Última versión | Minecraft | Cargador | Fecha |
 |---|---|---|---|---|---|
-| <img src="https://github.com/TyraVtuber/KodexLab-Modpacks/releases/download/canexpress%40recursos/icon-mxv0e5dp.png" alt="" width="32"> | [**canexpress**](eventos/canexpress/)<br><sub>`canexpress` · 1 versión</sub> | [v1.0.0](https://github.com/TyraVtuber/KodexLab-Modpacks/releases/tag/canexpress%40v1.0.0) | 1.21.1 | Fabric 0.20.1 | 19/12/2026 |
+| <img src="https://github.com/TyraVtuber/KodexLab-Modpacks/releases/download/canexpress%40recursos/icon-mxv0e5dp.png" alt="" width="32"> | [**CaneXpress - KodexLab**](eventos/canexpress/)<br><sub>`canexpress` · 2 versiones</sub> | [v1.0.1](https://github.com/TyraVtuber/KodexLab-Modpacks/releases/tag/canexpress%40v1.0.1) | 1.21.1 | Fabric 0.20.1 | 19/12/2026 |
 
 ## Cómo está organizado
 
