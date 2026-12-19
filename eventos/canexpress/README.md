@@ -1,14 +1,14 @@
 <!-- kodexlab:ficha · La genera KodexLab Launcher al publicar: los cambios hechos a mano se sustituyen. -->
 
-<p align="center"><img src="https://github.com/TyraVtuber/KodexLab-Modpacks/releases/download/canexpress%40recursos/logo-mxv0e70j.png" alt="canexpress" width="440"></p>
+<p align="center"><img src="https://github.com/TyraVtuber/KodexLab-Modpacks/releases/download/canexpress%40recursos/logo-mxv0e70j.png" alt="CaneXpress - KodexLab" width="440"></p>
 
-<h1 align="center">canexpress</h1>
+<h1 align="center">CaneXpress - KodexLab</h1>
 
 <p align="center">CaneXpress</p>
 
 ## Última versión
 
-**[v1.0.0](https://github.com/TyraVtuber/KodexLab-Modpacks/releases/tag/canexpress%40v1.0.0)** · publicada el 19/12/2026
+**[v1.0.1](https://github.com/TyraVtuber/KodexLab-Modpacks/releases/tag/canexpress%40v1.0.1)** · publicada el 19/12/2026
 
 | Minecraft | Cargador | Tamaño |
 |---|---|---|
@@ -22,6 +22,7 @@ Esta instancia se instala y se actualiza sola desde **KodexLab Launcher**: abre 
 
 | Versión | Fecha | Tamaño |
 |---|---|---|
+| [v1.0.1](https://github.com/TyraVtuber/KodexLab-Modpacks/releases/tag/canexpress%40v1.0.1) | 19/12/2026 | 234 MB |
 | [v1.0.0](https://github.com/TyraVtuber/KodexLab-Modpacks/releases/tag/canexpress%40v1.0.0) | 19/12/2026 | 234 MB |
 
 ---
