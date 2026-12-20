@@ -1,6 +1,6 @@
 <!-- kodexlab:ficha · La genera KodexLab Launcher al publicar: los cambios hechos a mano se sustituyen. -->
 
-<p align="center"><img src="https://github.com/TyraVtuber/KodexLab-Modpacks/releases/download/canexpress%40recursos/logo-mxv0e70j.png" alt="CaneXpress - KodexLab" width="440"></p>
+<p align="center"><img src="https://github.com/TyraVtuber/KodexLab-Modpacks/releases/download/canexpress%40recursos/logo-mxvfv1tf.png" alt="CaneXpress - KodexLab" width="440"></p>
 
 <h1 align="center">CaneXpress - KodexLab</h1>
 
